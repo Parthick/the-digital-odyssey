@@ -2,82 +2,178 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The Digital Odyssey</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <style>
-        body {
-            margin: 0;
-            font-family: Georgia, serif;
-            background: #f5f5f2;
-            color: #20252c;
-        }
+<title>The Digital Odyssey</title>
 
-        header {
-            text-align: center;
-            padding: 100px 20px;
-            background: #172333;
-            color: white;
-        }
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-        h1 {
-            font-size: 48px;
-            letter-spacing: 3px;
-        }
+body {
+    background: #0b101a;
+    color: #ffffff;
+    font-family: Georgia, serif;
+}
 
-        .subtitle {
-            font-size: 18px;
-            color: #c5d1df;
-        }
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    border-bottom: 1px solid #253143;
+}
 
-        main {
-            max-width: 750px;
-            margin: 60px auto;
-            padding: 20px;
-            text-align: center;
-            line-height: 1.8;
-        }
+.logo {
+    font-size: 19px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
 
-        footer {
-            text-align: center;
-            padding: 25px;
-            color: #777;
-        }
-    </style>
+nav a {
+    color: #aab9cd;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+}
+
+.hero {
+    min-height: 75vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 80px 12%;
+    background:
+      radial-gradient(ellipse at 80% 50%,
+      #203a57 0%, #101a2a 35%, #0b101a 75%);
+}
+
+.tag {
+    color: #8db8e7;
+    font-family: Arial, sans-serif;
+    letter-spacing: 4px;
+    font-size: 11px;
+    margin-bottom: 30px;
+}
+
+h1 {
+    font-size: clamp(42px, 8vw, 85px);
+    letter-spacing: 3px;
+    line-height: 1.12;
+    max-width: 850px;
+}
+
+h1 span {
+    color: #91abc9;
+}
+
+.intro {
+    max-width: 570px;
+    color: #b5c0ce;
+    font-family: Arial, sans-serif;
+    line-height: 1.9;
+    margin-top: 28px;
+    font-size: 15px;
+}
+
+.button {
+    display: inline-block;
+    width: fit-content;
+    margin-top: 35px;
+    padding: 15px 25px;
+    border: 1px solid #7697bc;
+    color: white;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    letter-spacing: 1px;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: #263e5a;
+}
+
+.story {
+    padding: 90px 12%;
+    background: #101722;
+    text-align: center;
+}
+
+.story h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.story p {
+    color: #aebaca;
+    font-family: Arial, sans-serif;
+    line-height: 1.8;
+    max-width: 650px;
+    margin: auto;
+}
+
+footer {
+    padding: 30px;
+    text-align: center;
+    color: #78889c;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    border-top: 1px solid #253143;
+}
+</style>
 </head>
 
 <body>
 
-<header>
-    <h1>THE DIGITAL ODYSSEY</h1>
-    <p class="subtitle">A Journey Through the Invisible World</p>
-</header>
+<nav>
+    <div class="logo">THE DIGITAL ODYSSEY</div>
+    <a href="#story">OUR JOURNEY</a>
+</nav>
 
-<main>
-    <h2>Every Connection Has a Story.</h2>
+<section class="hero">
 
-    <p>
-        What happens behind every connection we make
-        in the digital world?
+    <div class="tag">A STORY BEYOND THE SCREEN</div>
+
+    <h1>
+        THE WORLD IS CONNECTED.<br>
+        <span>BUT HOW?</span>
+    </h1>
+
+    <p class="intro">
+        Every second, billions of messages travel
+        across an invisible world. Every connection
+        has a purpose, every packet has a destination.
+        But few understand what happens behind them.
     </p>
 
+    <a class="button" href="#story">
+        ENTER THE DIGITAL WORLD →
+    </a>
+
+</section>
+
+<section class="story" id="story">
+
+    <h2>A Journey Is About To Begin.</h2>
+
     <p>
-        Explore the hidden world of networking,
-        technology and cybersecurity through
-        immersive storytelling.
+        An ordinary world. An unexpected discovery.
+        A journey into the invisible systems that
+        connect humanity.
+        <br><br>
+        Discover networking, technology and
+        cybersecurity through immersive storytelling.
     </p>
 
-    <h2>The Journey Begins Soon.</h2>
-
-    <p>
-        Discover the mystery. Understand the technology.
-        Follow the journey.
-    </p>
-</main>
+</section>
 
 <footer>
-    THE DIGITAL ODYSSEY · 2026
+    THE DIGITAL ODYSSEY · EVERY CONNECTION HAS A STORY.
 </footer>
 
 </body>
